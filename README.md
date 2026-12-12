@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm **Mohammed Boukidi** (Simo to my colleagues), a theoretical particle physicist and
+I'm **Mohammed Boukidi**, a theoretical particle physicist and
 postdoctoral researcher at the **Institute of Nuclear Physics, Polish Academy of Sciences
 (IFJ PAN)** in Kraków, where I am part of the **nCTEQ** collaboration. I completed my
 Ph.D. at Cadi Ayyad University in Morocco in 2024.
